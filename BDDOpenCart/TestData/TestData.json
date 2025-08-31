@@ -1,0 +1,18 @@
+﻿[
+
+  {
+    "loginPageHeading": "Returning Customer",
+    "user name": "",
+    "password": "",
+
+    "loggin Error message": " Warning: No match for E-Mail Address and/or Password. "
+  },
+
+  {
+    "loginPageHeading": "Returning Customer",
+    "user name": "hello",
+    "password": "dev",
+
+    "loggin Error message": " Warning: No match for E-Mail Address and/or Password. "
+  }
+]
